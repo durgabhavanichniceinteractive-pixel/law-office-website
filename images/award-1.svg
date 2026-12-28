@@ -1,0 +1,15 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 210" width="180" height="210">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#e5e4ec"/>
+    </linearGradient>
+  </defs>
+  <polygon points="10,0 170,0 170,162 90,205 10,162" fill="url(#g)"/>
+  <polygon points="72,0 108,0 108,28 90,38 72,28" fill="#e63936"/>
+  <circle cx="90" cy="17" r="5" fill="none" stroke="#ffffff" stroke-width="2"/>
+  <text x="90" y="86" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-weight="800" font-size="16" fill="#121118">TOP LAW FIRM</text>
+  <polygon points="2,106 178,106 172,119 178,132 2,132 8,119" fill="#e63936"/>
+  <text x="90" y="123" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-weight="700" font-size="11" letter-spacing="1" fill="#ffffff">NATIONAL</text>
+  <text x="90" y="166" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-weight="700" font-size="15" fill="#2d2c3a">2026</text>
+</svg>
