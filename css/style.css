@@ -452,5 +452,5 @@ footer{background-color:#0e0d13}
 .pagination a:hover,.pagination a.is-active{background:var(--accent);color:#fff}
 .pagination .pg-arrow{color:var(--accent);font-size:18px}
 .pagination .pg-arrow:hover{color:#fff}
-@media (max-width:1000px){.inner-two,.contact-cards,.blog-toolbar{grid-template-columns:1fr 1fr}.inner-two{grid-template-columns:1fr}.inner-grid>*,.centered-grid>*{flex:0 1 calc((100% - 24px)/2)}}
+@media (max-width:1000px){.inner-two,.contact-cards,.blog-toolbar{grid-template-columns:1fr 1fr}.inner-two{grid-template-columns:1fr}.sidebar{max-width:420px;width:100%;margin:0 auto}.inner-grid>*,.centered-grid>*{flex:0 1 calc((100% - 24px)/2)}}
 @media (max-width:760px){.inner-grid,.centered-grid,.contact-cards,.blog-toolbar,.callout-band{grid-template-columns:1fr;flex-direction:column;align-items:flex-start}.inner-grid>*,.centered-grid>*{flex:1 1 100%}.blog-toolbar>*{width:100%}.page-banner{padding:64px 0}.inner-sec{padding:50px 0}}
