@@ -1,7 +1,7 @@
 :root{--bg:#121118;--panel:#1b1a24;--accent:#e63936;--accent2:#c62d2a;--heading:#ffffff;--text:#b8b8c4;--line:#2d2c3a}
 *{box-sizing:border-box;margin:0;padding:0}
 body{background:var(--bg);font:17px/1.65 Inter,sans-serif;color:var(--text)}
-.page{background:var(--bg);overflow:hidden}
+.page{background:var(--bg);overflow-x:clip}
 h1,h2,h3,h4,.logo{font-family:'Playfair Display',serif;line-height:1.2;color:var(--heading)}
 a{color:var(--accent);text-decoration:none}
 a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid #fff;outline-offset:2px}
@@ -21,8 +21,8 @@ img{display:block;max-width:100%}
 .top-info .ic{width:17px;height:17px;stroke:var(--accent)}
 .top-cta{border:1px solid rgba(255,255,255,.45);border-radius:999px;padding:9px 24px;color:#fff;font:600 14px Inter,sans-serif;text-transform:uppercase;letter-spacing:.6px;white-space:nowrap;transition:background-color .2s,border-color .2s}
 .top-cta:hover{background:var(--accent);border-color:var(--accent)}
-.navbar{position:sticky;top:0;z-index:20;background:rgba(27,26,36,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--line);transition:background-color .4s cubic-bezier(.16,1,.3,1),box-shadow .4s cubic-bezier(.16,1,.3,1)}
-.navbar.is-scrolled{background:rgba(18,17,24,.96);box-shadow:0 10px 30px rgba(0,0,0,.35)}
+.navbar{position:relative;z-index:50;background:rgba(27,26,36,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--line);transition:background-color .4s cubic-bezier(.16,1,.3,1),box-shadow .4s cubic-bezier(.16,1,.3,1)}
+.navbar.is-scrolled{position:fixed;top:0;left:0;right:0;background:rgba(18,17,24,.96);box-shadow:0 10px 30px rgba(0,0,0,.35)}
 .bar{display:flex;align-items:center;justify-content:space-between;gap:24px;min-height:82px}
 .logo{display:flex;align-items:center;gap:10px;color:#fff;font-size:clamp(21px,1.8vw,28px);line-height:1;letter-spacing:1px;text-transform:uppercase;white-space:nowrap;flex:none}
 .logo .ic{width:38px;height:38px;stroke:#fff}

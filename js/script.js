@@ -77,11 +77,21 @@ if (banner && slides.length > 1) {
   startAuto();
 }
 
-// Sticky navbar elevation on scroll
+// Sticky navbar elevation on scroll across the whole site
 const navbar = document.querySelector('.navbar');
+const topbar = document.querySelector('.topbar');
+const heroHeader = document.querySelector('header.hero');
 if (navbar) {
-  const onScroll = () => navbar.classList.toggle('is-scrolled', window.scrollY > 40);
+  const onScroll = () => {
+    const threshold = topbar ? topbar.offsetHeight : 54;
+    const stuck = window.scrollY > threshold;
+    navbar.classList.toggle('is-scrolled', stuck);
+    if (heroHeader) {
+      heroHeader.style.paddingTop = stuck ? `${navbar.offsetHeight}px` : '';
+    }
+  };
   window.addEventListener('scroll', onScroll, { passive: true });
+  window.addEventListener('resize', onScroll, { passive: true });
   onScroll();
 }
 
